@@ -22,12 +22,12 @@ Quick Links
 
   [Installation](https://github.com/gregorik/SafeSaveDev/wiki/Installation)
 
-    [How to Read the Lights](https://github.com/gregorik/SafeSaveDev/wiki/How-to-read-the-lights)
+  [How to Read the Lights](https://github.com/gregorik/SafeSaveDev/wiki/How-to-read-the-lights)
 
-    [Guide: Set up Git & LFS in 5 Minutes](https://github.com/gregorik/SafeSaveDev/wiki/Guide:-Set-up-Git-&-LFS-in-5-Minutes)
+  [Guide: Set up Git & LFS in 5 Minutes](https://github.com/gregorik/SafeSaveDev/wiki/Guide:-Set-up-Git-&-LFS-in-5-Minutes)
 
-    [Troubleshooting](https://github.com/gregorik/SafeSaveDev/wiki/Troubleshooting)
+  [Troubleshooting](https://github.com/gregorik/SafeSaveDev/wiki/Troubleshooting)
 
-    [Safety and Disclaimers](https://github.com/gregorik/SafeSaveDev/wiki/Safety-and-Disclaimers)
+  [Safety and Disclaimers](https://github.com/gregorik/SafeSaveDev/wiki/Safety-and-Disclaimers)
 
-    [Technical Architecture)](https://github.com/gregorik/SafeSaveDev/wiki/Technical-Architecture)
+  [Technical Architecture)](https://github.com/gregorik/SafeSaveDev/wiki/Technical-Architecture)
