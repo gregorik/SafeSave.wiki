@@ -20,10 +20,14 @@ SafeSave is loud.
 
 Quick Links
 
-    [Installation Guide](https://www.google.com/url?sa=E&q=Installation)
+  [Installation](https://github.com/gregorik/SafeSaveDev/wiki/Installation)
 
-    [How to Read the Lights](https://www.google.com/url?sa=E&q=User-Manual)
+    [How to Read the Lights](https://github.com/gregorik/SafeSaveDev/wiki/How-to-read-the-lights)
 
-    [Guide: Set up Git & LFS in 5 Minutes](https://www.google.com/url?sa=E&q=Guide%3A-Setup-Git-%26-LFS)
+    [Guide: Set up Git & LFS in 5 Minutes](https://github.com/gregorik/SafeSaveDev/wiki/Guide:-Set-up-Git-&-LFS-in-5-Minutes)
 
-    [Technical Documentation (For Programmers)](https://www.google.com/url?sa=E&q=Technical-Architecture)
+    [Troubleshooting](https://github.com/gregorik/SafeSaveDev/wiki/Troubleshooting)
+
+    [Safety and Disclaimers](https://github.com/gregorik/SafeSaveDev/wiki/Safety-and-Disclaimers)
+
+    [Technical Architecture)](https://github.com/gregorik/SafeSaveDev/wiki/Technical-Architecture)
