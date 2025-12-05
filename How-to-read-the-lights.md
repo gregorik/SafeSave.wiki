@@ -2,6 +2,7 @@
 The Traffic Light System
 
 SafeSave resides in the main Level Editor toolbar (next to Play). It actively monitors your project status.
+
 🟢 Green: Synced
 
 "You are Safe."
