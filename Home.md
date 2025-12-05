@@ -1,7 +1,7 @@
 # Home
-🚦 SafeSave: The Traffic Light for Unreal Engine
+## 🚦 SafeSave: The Traffic Light for Unreal Engine
 
-Stop screaming "Who locked the map?!"
+_Stop screaming "Who locked the map?!"_
 
 SafeSave is a Source Control assistant that lives in your Unreal Engine toolbar. It replaces complex Git/Perforce menus with a simple Traffic Light system, letting you know instantly if it is safe to work.
 Why use SafeSave?
@@ -30,4 +30,4 @@ Quick Links
 
   [Safety and Disclaimers](https://github.com/gregorik/SafeSaveDev/wiki/Safety-and-Disclaimers)
 
-  [Technical Architecture)](https://github.com/gregorik/SafeSaveDev/wiki/Technical-Architecture)
+  [Technical Architecture](https://github.com/gregorik/SafeSaveDev/wiki/Technical-Architecture)
